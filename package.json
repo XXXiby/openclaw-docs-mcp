@@ -1,0 +1,46 @@
+{
+  "name": "openclaw-docs-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for searching OpenClaw documentation at docs.openclaw.ai",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "openclaw-docs-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "openclaw",
+    "documentation",
+    "search",
+    "ai",
+    "llm"
+  ],
+  "author": "OpenClaw Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XXXiby/openclaw-docs-mcp"
+  },
+  "homepage": "https://docs.openclaw.ai",
+  "bugs": {
+    "url": "https://github.com/XXXiby/openclaw-docs-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cheerio": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "xml2js": "^0.6.2"
+  }
+}
